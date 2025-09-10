@@ -3,7 +3,7 @@
 - Sou estudante de engrenharia da computação na Faculdade Gran Tietê.
 - Pretendo me tronar um desenvolvedor JS.
 
-- <div>
+  <div>
   <a href="https://github.com/LucasCatozo>
        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LucasCatozo&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasCatozo&layout=compact&langs_count=16&theme=dracula"/>
