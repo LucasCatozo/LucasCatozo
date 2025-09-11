@@ -1,6 +1,7 @@
 ## Olá! Eu sou o Lucas Catozo
 
 - Sou estudante de engrenharia da computação na Faculdade Gran Tietê.
+- Gosto muito da parte Front End em desenvolvimento de projetos.
 - Pretendo me tronar um desenvolvedor JS.
 
   <div>
